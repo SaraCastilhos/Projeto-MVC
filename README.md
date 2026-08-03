@@ -6,6 +6,8 @@
 
 Aplicação web simples e funcional para gerenciamento de produtos, desenvolvida como atividade prática para demonstrar o padrão de arquitetura **MVC (Model-View-Controller)** com **Node.js** e **Express**. O sistema permite cadastrar, listar, editar, excluir e buscar produtos, utilizando armazenamento em memória (sem banco de dados).
 
+> ⚠️ **Este projeto foi unificado.** A versão completa e final (CRUD de produtos + autenticação + documentação) está em: [mvc-projeto-completo](https://github.com/SaraCastilhos/mvc-projeto-completo)
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
